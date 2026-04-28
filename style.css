@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-size: 62.5%;
+  /* 1rem = 10px */
+  background-image: url("./assets/images/background.png");
+  background-position: center center;
+  background-size: cover;
+}
+
+
+header {
+  padding: 2rem 8rem;
+}
+
+#logo {
+  height: 3.4rem;
+}
+
+
+main {
+  color: #ccc;
+  position: absolute;
+  top: 50%;
+  left: 28%;
+  transform: translate(-50%, -50%);
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+}
+
+
+.text p {
+  font-size: 1.4rem;
+}
+
+
+.heading h1 {
+  color: white;
+  font-size: 4rem;
+  font-weight: 600;
+
+  & span {
+    color: #FE555D;
+  }
+}
+
+.timer {
+  margin: 1rem 0rem;
+  color: white;
+}
+
+.timer span {
+  font-size: 4.4rem;
+  position: relative;
+  padding: 0rem 1rem;
+}
+
+.days::after {
+  content: "Days";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+}
+
+.hours::after {
+  content: "Hours";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+}
+
+.hours::after {
+  content: "Hours";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+}
+
+.minutes::after {
+  content: "Minutes";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+}
+
+.seconds::after {
+  content: "Seconds";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+}
+
+.learn-more-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  cursor: pointer;
+  border: 1px solid white;
+  width: 12rem;
+  height: 4rem;
+  font-size: 1.2rem;
+  margin: 3rem 0rem;
+}
+
+
+#triangle {
+  height: 1.4rem;
+}
+
+#rocket {
+  position: absolute;
+  top: 80%;
+  right: 4%;
+  transition: all 1s linear;
+  transform: translate(-50%, -50%);
+  height: 22rem;
+  animation: moveRocket 3s linear 0s infinite;
+  -webkit-animation: moveRocket 3s linear 0s infinite;
+  -webkit-transition: all 1s linear;
+  -moz-transition: all 1s linear;
+  -ms-transition: all 1s linear;
+  -o-transition: all 1s linear;
+}
+
+
+@keyframes moveRocket {
+  from {
+    opacity: 0;
+    transform: translate(0px, 0px);
+    -webkit-transform: translate(0px, 0px);
+    -moz-transform: translate(0px, 0px);
+    -ms-transform: translate(0px, 0px);
+    -o-transform: translate(0px, 0px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(0px, -800px);
+    -webkit-transform: translate(0px, -800px);
+    -moz-transform: translate(0px, -800px);
+    -ms-transform: translate(0px, -800px);
+    -o-transform: translate(0px, -800px);
+  }
+}
