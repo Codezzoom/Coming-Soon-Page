@@ -22,10 +22,10 @@ function startTimer() {
     const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
     const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
     const s = Math.floor((distance % (1000 * 60)) / 1000);
-    days.innerText = d < 10 && d > 0 ? 0 + d : d;
-    hours.innerText = h < 10 && h > 0 ? `0${h}` : h;
-    minutes.innerText = m < 10 && m > 0 ? `0${m}` : m;
-    seconds.innerText = s < 10 && s > 0 ? `0${s}` : s;
+    days.innerText = d < 10 ? `0${h}` : d;
+    hours.innerText = h < 10 ? `0${h}` : h;
+    minutes.innerText = m < 10 ? `0${m}` : m;
+    seconds.innerText = s < 10 ? `0${s}` : s;
   }, 1000);
 }
 
